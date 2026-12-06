@@ -1,5 +1,6 @@
 #include "model/Visit.h"
 
+#include <cmath>
 #include <iomanip>
 #include <stdexcept>
 
@@ -43,8 +44,8 @@ void Visit::setServices(const std::string& services) {
 }
 
 void Visit::setPrice(double price) {
-    if (price <= 0) {
-        throw std::invalid_argument("Price must be positive");
+    if (!std::isfinite(price) || price <= 0) {
+        throw std::invalid_argument("Price must be a positive number");
     }
     m_price = price;
 }

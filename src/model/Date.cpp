@@ -9,12 +9,20 @@
 
 Date::Date() : m_day(1), m_month(1), m_year(2000) {}
 
-Date::Date(int day, int month, int year) : m_day(day), m_month(month), m_year(year)
+Date::Date(int day, int month, int year) : Date()
+{
+    setDate(day, month, year);
+}
+
+void Date::setDate(int day, int month, int year)
 {
     if (!isValid(day, month, year))
     {
         throw std::invalid_argument("Invalid date");
     }
+    m_day = day;
+    m_month = month;
+    m_year = year;
 }
 
 int Date::getDay() const { return m_day; }

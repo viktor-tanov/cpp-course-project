@@ -1,0 +1,13 @@
+microchip;date;diagnosis;services;price;treatment
+100000000000001;2026-09-03;Healthy;Annual check-up, rabies vaccination;55.00;
+100000000000001;2026-11-10;Otitis externa;Exam, ear cleaning;65.00;Ear drops twice daily for 7 days
+100000000000001;2026-11-20;Otitis healed;Follow-up exam;25.00;
+100000000000002;2026-09-15;Healthy;Vaccination, deworming;48.50;
+100000000000003;2026-10-02;Arthritis;Exam, X-ray;120.00;Anti-inflammatory tablets for 14 days
+100000000000003;2026-11-05;Dental tartar;Dental cleaning under anaesthesia;180.00;Soft food for 3 days
+100000000000004;2026-10-21;Overgrown beak;Beak trimming;20.00;
+100000000000005;2026-09-28;Puppy check;Exam, vaccination, microchipping;70.00;
+100000000000005;2026-10-26;Gastroenteritis;Exam, blood test;95.50;Probiotics and bland diet for 5 days
+100000000000006;2026-11-14;Kidney insufficiency;Exam, blood and urine tests;140.00;Renal diet, follow-up in 1 month
+100000000000007;2026-10-09;Overgrown teeth;Teeth trimming;35.00;Hay-rich diet
+100000000000007;2026-11-25;Healthy;Nail trim;15.00;

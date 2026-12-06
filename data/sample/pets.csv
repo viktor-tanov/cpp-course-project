@@ -1,0 +1,8 @@
+microchip;ownerId;name;species;breed;age
+100000000000001;1;Rex;Dog;German Shepherd;5
+100000000000002;1;Mia;Cat;British Shorthair;3
+100000000000003;2;Bella;Dog;Beagle;9
+100000000000004;2;Kiki;Bird;Budgerigar;2
+100000000000005;3;Max;Dog;Labrador Retriever;1
+100000000000006;4;Luna;Cat;;7
+100000000000007;4;Tosho;Rabbit;Dwarf Lop;4

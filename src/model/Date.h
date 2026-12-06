@@ -11,6 +11,8 @@ class Date {
         int getMonth() const;
         int getYear() const;
 
+        void setDate(int day, int month, int year);
+
         std::string toString() const;
 
         bool operator<(const Date& other) const;
